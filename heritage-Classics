@@ -1,0 +1,276 @@
+import os
+
+# === Create Folder Structure ===
+folders = [
+    "Heritage-Classics/css",
+    "Heritage-Classics/js",
+    "Heritage-Classics/images"
+]
+for folder in folders:
+    os.makedirs(folder, exist_ok=True)
+
+# === HTML Pages Content ===
+pages = {
+"index.html": """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heritage Classic Car Restorations</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <h1 class="logo">Heritage Classics</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h2>Restoring the Legacy of Classic Cars</h2>
+    <p>Expert restoration and preservation services across the UK.</p>
+    <a href="services.html" class="btn">View Services</a>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="container">
+    <h2>Passionate About Classics</h2>
+    <p>We specialize in breathing new life into timeless classics, from Jaguar E-Types to Mini Coopers.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2025 Heritage Classic Car Restorations | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+""",
+
+"about.html": """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Heritage Classic Car Restorations</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <h1 class="logo">Heritage Classics</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <h2>About Us</h2>
+    <p>Our journey in restoring the most iconic classic cars of the UK</p>
+  </div>
+</section>
+
+<section class="about-section">
+  <div class="container">
+    <img src="images/about-workshop.jpg" alt="Workshop">
+    <p>Founded by passionate car enthusiasts, Heritage Classics has been bringing life back to timeless vehicles for over 20 years. 
+    Our expert team covers everything from full chassis restoration to authentic interior retrims.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2025 Heritage Classic Car Restorations | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+""",
+
+"services.html": """<!-- FULL SERVICES PAGE CONTENT FROM PREVIOUS MESSAGE -->""",
+
+"gallery.html": """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery - Heritage Classic Car Restorations</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <h1 class="logo">Heritage Classics</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <h2>Our Work</h2>
+    <p>A showcase of our finest classic car restorations</p>
+  </div>
+</section>
+
+<section class="gallery-section">
+  <div class="container gallery-grid">
+    <img src="images/car1.jpg" alt="Classic Car 1">
+    <img src="images/car2.jpg" alt="Classic Car 2">
+    <img src="images/car3.jpg" alt="Classic Car 3">
+    <img src="images/car4.jpg" alt="Classic Car 4">
+    <img src="images/car5.jpg" alt="Classic Car 5">
+    <img src="images/car6.jpg" alt="Classic Car 6">
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2025 Heritage Classic Car Restorations | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+""",
+
+"testimonials.html": """<!-- FULL TESTIMONIALS PAGE CONTENT FROM PREVIOUS MESSAGE -->""",
+
+"contact.html": """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - Heritage Classic Car Restorations</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <h1 class="logo">Heritage Classics</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <p>Get in touch for your restoration project</p>
+  </div>
+</section>
+
+<section class="contact-section">
+  <div class="container">
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2025 Heritage Classic Car Restorations | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+"""
+}
+
+# Write HTML files
+for file, content in pages.items():
+    with open(os.path.join("Heritage-Classics", file), "w", encoding="utf-8") as f:
+        f.write(content)
+
+# === CSS & JS (Basic) ===
+css = """body{font-family:Arial,sans-serif;margin:0;padding:0;}
+header{background:#1b3d2f;color:#fff;padding:20px 0;}
+.container{width:90%;max-width:1200px;margin:0 auto;}
+.nav-links{list-style:none;display:flex;gap:15px;}
+.nav-links a{color:white;text-decoration:none;}
+.nav-links a.active{color:#e0b973;}
+.hero{background:#e0b973;color:#1b3d2f;text-align:center;padding:80px 20px;}
+footer{background:#1b3d2f;color:white;text-align:center;padding:20px;}
+.btn{background:#1b3d2f;color:white;padding:10px 20px;text-decoration:none;border-radius:5px;}
+"""
+with open("Heritage-Classics/css/style.css", "w") as f:
+    f.write(css)
+
+js = """const toggle=document.querySelector('.menu-toggle');
+const nav=document.querySelector('nav ul');
+if(toggle){toggle.addEventListener('click',()=>nav.classList.toggle('show'));}
+"""
+with open("Heritage-Classics/js/script.js", "w") as f:
+    f.write(js)
+
+# === Placeholder Image Links ===
+placeholders = [
+    "https://picsum.photos/800/600?car1",
+    "https://picsum.photos/800/600?car2",
+    "https://picsum.photos/800/600?car3",
+    "https://picsum.photos/400/400?team1",
+    "https://picsum.photos/400/400?team2",
+    "https://picsum.photos/400/400?team3",
+    "https://picsum.photos/200/200?client1",
+    "https://picsum.photos/200/200?client2",
+    "https://picsum.photos/200/200?client3"
+]
+with open("Heritage-Classics/images/placeholder-links.txt", "w") as f:
+    f.write("\n".join(placeholders))
